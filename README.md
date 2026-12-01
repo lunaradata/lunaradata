@@ -1,16 +1,13 @@
-## Hi there 👋
+# Lunara Domingos
 
-<!--
-**lunaradata/lunaradata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+*Transforming data into knowledge and information into better decisions.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am at the beginning of my journey in Data Analytics, building my knowledge and developing my skills step by step.
+
+### Areas of Learning
+
+Excel | Python | MySQL | Power BI
+
+Onde há fé, haverá sempre esperança!
